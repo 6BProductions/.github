@@ -12,7 +12,7 @@ Based in the Netherlands, 6B Productions (6BP) builds cross-platform application
 
 * **Local-First Desktop Software:** Cross-platform tools (Linux, macOS, Windows) built to solve real problems.
 * **Domain-Specific Mobile Apps:** Focusing on sports and active lifestyle (for now).
-* **Open-Source Utilities:** Permissively and GPL-licensed tools solving concrete workflow bottlenecks without cloud dependencies or telemetry.
+* **Open-Source Utilities:** Permissively and GPL-licensed tools solving concrete problems that nag us, primarily.
 
 ### Our Principles
 
