@@ -16,7 +16,7 @@ Based in the Netherlands, 6B Productions (6BP) builds cross-platform application
 
 ### Our Principles
 
-* **Keep it Real:** Our attitude and our products dislike BS and drama. We get things done, we try to make users happy.
+* **Keep it Real:** Our attitude and our products get things done. We try to make users happy and stay away from BS.
 * **Respect the User:** Everything on the user's hardware whenever possible. Minimizing data harvesting, maximizing privacy.
 * **Never Give Up:** No product is perfect, so we keep on improving them and we love users' feedback. Even when it's harsh.
 
